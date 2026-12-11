@@ -3,6 +3,8 @@
 A small Factorio mod that reverts the floor tile swap from SeaBlock
 (`data-updates/concrete.lua`).
 
+![Which floor tile each item places, with SeaBlock and with this mod](images/comparison.png)
+
 With this mod:
 
 - **Concrete** and **refined concrete** place their own vanilla tiles again.
@@ -46,6 +48,15 @@ item/tile pair it:
 ## Localization
 
 Mod name and description are translated in `locale/en` and `locale/de`.
+
+## License
+
+The code in this repository is licensed under the [MIT License](LICENSE).
+
+The images (`thumbnail.png` and `images/comparison.png`) are not covered by the
+MIT License. They contain in-game screenshots of Factorio (© Wube Software) and
+graphics from Angel's Mods, which are licensed under
+[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
 ## Author
 
