@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+._*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Packaged mod builds
+*.zip
+dist/
+build/
+
+# Claude Code local settings
+.claude/settings.local.json

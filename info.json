@@ -1,0 +1,13 @@
+{
+  "name": "SeaBlock-revert-concrete-swap",
+  "version": "1.0.0",
+  "factorio_version": "2.1",
+  "title": "Sea Block: Concrete without tile swap",
+  "author": "Mind_ev3",
+  "description": "Reverts the floor tile swap from SeaBlock (data-updates/concrete.lua): concrete and refined concrete place their own vanilla texture again, and Angel's concrete bricks place their own tiles again.",
+  "dependencies": [
+    "base >= 2.1.20",
+    "SeaBlock21",
+    "angelssmelting"
+  ]
+}
